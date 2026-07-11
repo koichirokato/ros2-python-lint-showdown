@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "lint-showdown-approach3"
+version = "0.0.1"
+description = "Approach 3: poetry + mypy, reading rosidl-generated .pyi stubs"
+authors = ["you <you@example.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+mypy = "^1.10"
+flake8 = "^7.0"
+flake8-functions = "^0.0.8"
+flake8-import-order = "^0.19.2"
+flake8-pep585 = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

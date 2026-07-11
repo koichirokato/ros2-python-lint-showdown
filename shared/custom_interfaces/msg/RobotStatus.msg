@@ -1,0 +1,3 @@
+float64 battery_voltage
+int32 error_code
+string status_text

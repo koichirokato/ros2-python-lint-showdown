@@ -1,0 +1,30 @@
+services:
+  approach0-default:
+    build:
+      context: .
+      dockerfile: approach0-default/Dockerfile
+    container_name: lint-showdown-approach0
+
+  approach1-hack:
+    build:
+      context: .
+      dockerfile: approach1-hack/Dockerfile
+    container_name: lint-showdown-approach1
+
+  approach2-precommit:
+    build:
+      context: .
+      dockerfile: approach2-precommit/Dockerfile
+    container_name: lint-showdown-approach2
+
+  approach3-poetry:
+    build:
+      context: .
+      dockerfile: approach3-poetry/Dockerfile
+    container_name: lint-showdown-approach3
+
+  approach4-uv:
+    build:
+      context: .
+      dockerfile: approach4-uv/Dockerfile
+    container_name: lint-showdown-approach4
